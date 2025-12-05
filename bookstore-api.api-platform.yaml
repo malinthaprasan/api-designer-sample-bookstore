@@ -1,0 +1,20 @@
+version: api-platform.wso2.com/v1
+kind: http/rest
+spec:
+  name: Bookstore API
+  version: 1.0.0
+  context: /bookstore-api
+  description: API for managing books in a bookstore
+  upstreams:
+    - url: https://api.bookstore.com/v1
+  operations:
+    - method: GET
+      path: /books
+    - method: POST
+      path: /books
+    - method: GET
+      path: /books/{bookId}
+    - method: PUT
+      path: /books/{bookId}
+    - method: DELETE
+      path: /books/{bookId}
